@@ -5,7 +5,7 @@
 First release of the redesigned resume website.
 
 - Rebuilt as a static HTML and CSS site, without Bootstrap, jQuery or other external dependencies.
-- Updated experience, toolkit, certifications, education, training and community work.
+- Updated experience, tech stack, certifications, education, training and community work.
 - Added company logos, a new portrait and a downloadable resume.
 - Added links to LinkedIn, GitHub, Credly and certificate verification.
 - Added responsive layouts for desktop, tablet and mobile.

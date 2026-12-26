@@ -96,8 +96,8 @@ summary { cursor: pointer; font-weight: 600; padding-block: .4rem; }
 summary:hover { text-decoration: underline; text-underline-offset: .2em; }
 details ul { margin-top: .5rem; }
 
-/* Toolkit */
-.toolkit { background: #b9c8cb; padding-block: clamp(3.5rem, 7vw, 5.5rem); }
+/* Tech stack */
+.tech-stack { background: #b9c8cb; padding-block: clamp(3.5rem, 7vw, 5.5rem); }
 .intro { margin-top: .9rem; }
 .pipeline { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1.25rem; margin-top: 2.75rem; }
 .pipeline li { position: relative; padding-top: 2rem; }
@@ -169,5 +169,5 @@ footer { background: var(--petrol); color: #cfdcdd; font-size: .925rem; padding-
 
 @media print {
   .top, .actions, .skip { display: none; }
-  body, .hero, .profile, .toolkit, .contact, footer { background: #fff; color: #000; }
+  body, .hero, .profile, .tech-stack, .contact, footer { background: #fff; color: #000; }
 }
