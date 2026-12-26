@@ -1,305 +1,264 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <title>Personal CV</title>
-
-  <link rel="stylesheet" href="style.css">
-  <link href='https://fonts.googleapis.com/css?family=Mukta' rel='stylesheet'>
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
-    integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-
-
-  <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
-    integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous">
-  </script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"
-    integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous">
-  </script>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"
-    integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous">
-  </script>
-  <style>
-    body {
-      font-family: 'Mukta';
-      font-size: 18px;
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Piscki Pratama | DevOps Engineer, Kubernetes and Cloud Platforms</title>
+  <meta name="description" content="DevOps Engineer with 6+ years building and operating cloud-native platforms for national-scale public services in Indonesia. CKA, CKAD, Google Cloud and AWS certified.">
+  <link rel="canonical" href="https://pisckipratama.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Piscki Pratama | DevOps Engineer">
+  <meta property="og:description" content="Kubernetes, GitOps, DevSecOps and observability for national-scale public services in Indonesia.">
+  <meta property="og:url" content="https://pisckipratama.github.io/">
+  <meta property="og:image" content="https://pisckipratama.github.io/assets/img/piscki-pratama.jpg">
+  <meta name="theme-color" content="#33515d">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
-
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-  <!-- Header Section-->
-  <section id="header">
-    <div class="container text-center">
-      <div class="user-box">
-        <img src="img/pp.jpeg">
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="#top">Piscki Pratama</a>
+    <nav aria-label="Main">
+      <a href="#experience">Experience</a>
+      <a href="#toolkit">Toolkit</a>
+      <a href="#credentials">Credentials</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="role">DevOps Engineer</p>
         <h1>Piscki Febiryansyah Pratama</h1>
-        <p>Junior Developer</p>
+        <p class="lead">I build and operate the cloud-native platforms behind national-scale public services in Indonesia, including the KAI Access railway ticketing platform and the Indonesia National Single Window.</p>
+        <div class="actions">
+          <a class="btn btn-main" href="assets/resume/Piscki-Pratama-Resume.pdf" download>Download resume (PDF)</a>
+          <a class="btn" href="https://www.linkedin.com/in/pisckipratama" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/pisckipratama" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.credly.com/users/piscki-pratama" target="_blank" rel="noopener">Credly</a>
+        </div>
+        <p class="where">Based in Bandung, Indonesia. Open to relocation within Indonesia, and to Singapore and Malaysia.</p>
       </div>
-    </div>
-    <div class="scroll-btn">
-      <div class="scroll-bar">
-        <a href="#about">
-          <span></span>
-        </a>
+      <div class="portrait">
+        <img src="assets/img/piscki-pratama.jpg" width="800" height="800" alt="Portrait of Piscki Pratama, smiling with arms crossed, in a grey button-up shirt">
       </div>
     </div>
   </section>
 
-  <!-- User info section -->
-  <section id="user-info">
-    <div class="nav-bar">
-      <nav class="navbar navbar-expand-lg">
-        <a class="navbar-brand" href="#">Piscki F. Pratama</a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
-          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-          <i class="fa fa-bars"></i>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-          <ul class="navbar-nav ml-auto">
-            <li class="nav-item">
-              <a class="nav-link" href="#top">HOME</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#about">ABOUT ME</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#resume">RESUME</a>
-            </li>
-            <!-- <li class="nav-item">
-                            <a class="nav-link" href="#services">SERVICES</a>
-                        </li> -->
-            <li class="nav-item">
-              <a class="nav-link" href="#contact">CONTACT</a>
-            </li>
+  <section class="profile">
+    <div class="wrap profile-grid">
+      <h2>Six years of keeping critical services running</h2>
+      <div>
+        <p>I have spent more than six years in IT consulting, working inside hybrid-cloud and multi-site environments where downtime affects travellers, traders and government agencies.</p>
+        <p>My work covers the full delivery path: Kubernetes platforms, GitOps and DevSecOps pipelines, secrets management, and the observability that shows a team what is happening in production. I am results-oriented, careful with detail, and always looking for the next manual task to automate.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="experience" id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+
+      <article class="job">
+        <header class="job-head">
+          <div class="logo"><img src="assets/img/logos/nashta.png" width="300" height="300" alt="Nashta Group logo"></div>
+          <div>
+            <h3>PT Nashta Global Utama</h3>
+            <p class="job-role">DevOps Engineer, IT consulting</p>
+          </div>
+          <p class="dates">Jul 2020 – Present</p>
+        </header>
+
+        <div class="clients">
+          <section class="client">
+            <div class="client-id">
+              <div class="logo"><img src="assets/img/logos/kai.svg" width="295" height="124" alt="Kereta Api Indonesia logo"></div>
+              <div>
+                <h4>PT Kereta Api Indonesia (KAI)</h4>
+                <p>Client: KAI Access, the national railway ticketing platform</p>
+              </div>
+            </div>
+            <ul>
+              <li>Deploy and operate all KAI Access services on a public cloud platform and an on-premises OKD cluster, using a GitOps workflow with Argo CD.</li>
+              <li>Tuned Kubernetes for peak ticket sales, such as the Eid homecoming season, with horizontal pod autoscaling and liveness and readiness probes.</li>
+              <li>Designing an active-active, multi-data-center architecture with a cloud standby site, targeting a 99.99% availability SLA.</li>
+              <li>Implementing HashiCorp Vault across multiple Kubernetes clusters, with dynamic MySQL and PostgreSQL credentials and External Secrets Operator.</li>
+              <li>Built observability, dashboards and alerting with Datadog, Prometheus, Grafana and VictoriaLogs.</li>
+            </ul>
+            <details>
+              <summary>More on this engagement</summary>
+              <ul>
+                <li>Installed and configured supporting infrastructure, including Redis and databases.</li>
+                <li>Wrote Bash, Python and Ansible automation to reduce repetitive operational work.</li>
+                <li>Support development teams with deployments, error investigation and tracing.</li>
+              </ul>
+            </details>
+          </section>
+
+          <section class="client">
+            <div class="client-id">
+              <div class="logo"><img src="assets/img/logos/lnsw.png" width="256" height="256" alt="Lembaga National Single Window logo"></div>
+              <div>
+                <h4>Indonesia National Single Window (INSW)</h4>
+                <p>Client: LNSW, the agency that runs Indonesia's single window for trade</p>
+              </div>
+            </div>
+            <ul>
+              <li>Built a DevSecOps pipeline on self-hosted GitLab CI for the build, testing and security scanning of all LNSW services across development, staging and production.</li>
+              <li>Managed TKGI Kubernetes clusters across a primary data center and a disaster recovery center, kept in 1:1 configuration with Argo CD.</li>
+              <li>Set up and managed Kong API Gateway, with plugins for security and observability.</li>
+              <li>Implemented centralized logging with the ELK Stack and VictoriaLogs, and monitoring with Prometheus, Grafana and Blackbox Exporter.</li>
+              <li>Built a monitoring UI that tracks synchronization status across multi-site clusters.</li>
+            </ul>
+            <details>
+              <summary>More on this engagement</summary>
+              <ul>
+                <li>Created and optimized Dockerfiles for backend and frontend services.</li>
+                <li>Installed and configured Redis, RabbitMQ, Harbor, Rancher, Mattermost and Hoppscotch.</li>
+                <li>Automated operational tasks with Ansible, Bash and Python.</li>
+                <li>Worked with developers, QA, infrastructure engineers, analysts and project managers to keep services stable and moving forward.</li>
+                <li>Troubleshot and resolved production issues to maintain stability and availability.</li>
+              </ul>
+            </details>
+          </section>
+        </div>
+      </article>
+
+      <article class="job">
+        <header class="job-head">
+          <div class="logo"><img src="assets/img/logos/artopologi.svg" width="322" height="37" alt="Artopologi logo"></div>
+          <div>
+            <h3>Artopologi</h3>
+            <p class="job-role">Freelance DevOps Engineer, part-time</p>
+          </div>
+          <p class="dates">Jul 2022 – Jul 2025</p>
+        </header>
+        <div class="job-body">
+          <ul>
+            <li>Built the hosting platform on Vultr Kubernetes Engine, including cloud infrastructure and a hardened production database.</li>
+            <li>Led the migration from an IaaS architecture to a PaaS approach to improve scalability, cost and operational efficiency.</li>
+            <li>Designed the original Jenkins CI/CD pipeline, then led the move to GitHub Actions.</li>
+            <li>Implemented monitoring and centralized logging with Prometheus, Grafana and Loki.</li>
           </ul>
         </div>
-      </nav>
-    </div>
+      </article>
 
-    <!-- About -->
-    <div class="about container" id="about">
-      <div class="row">
-        <div class="col-md-6 text-center">
-          <img src="img/pp.jpeg" class="profile-img" width="400" height="500">
+      <article class="job">
+        <header class="job-head">
+          <div class="logo"><img src="assets/img/logos/nolimit.png" width="192" height="192" alt="NoLimit Indonesia logo"></div>
+          <div>
+            <h3>NoLimit Indonesia</h3>
+            <p class="job-role">Technical Support</p>
+          </div>
+          <p class="dates">Aug 2018 – Dec 2019</p>
+        </header>
+        <div class="job-body">
+          <ul>
+            <li>Resolved client-reported issues, including system failures and performance incidents.</li>
+            <li>Monitored systems and provided first-line application and infrastructure troubleshooting.</li>
+            <li>Recovered social media data for clients and analysts, and worked with the analyst team, marketing team and CEO to align operations.</li>
+          </ul>
         </div>
-        <div class="col-md-6">
-          <h3>Who am I?</h3>
-          <p>Hello I'm Piscki, I'm Indonesian. I very interested about Information Technology, especially Web
-            Programming. I always motivated to be an expert in Web Programming, so I never ending learning
-            about something new and keep improving for the best skills.
-          </p>
-          <div class="skills-bar">
-            <p>NodeJS/ES6</p>
-            <div class="progress">
-              <div class="progress-bar" style="width: 90%;">90%</div>
-            </div>
-
-            <p>Git/Github</p>
-            <div class="progress">
-              <div class="progress-bar" style="width: 85%;">85%</div>
-            </div>
-
-            <p>Linux</p>
-            <div class="progress">
-              <div class="progress-bar" style="width: 90%;">90%</div>
-            </div>
-
-            <p>HTML/CSS & Bootstrap</p>
-            <div class="progress">
-              <div class="progress-bar" style="width: 85%;">85%</div>
-            </div>
-
-            <p>MongoDB</p>
-            <div class="progress">
-              <div class="progress-bar" style="width: 85%;">85%</div>
-            </div>
-
-            <p>PostgreSQL</p>
-            <div class="progress">
-              <div class="progress-bar" style="width: 85%;">85%</div>
-            </div>
-          </div>
-        </div>
-      </div>
+      </article>
     </div>
-
-    <!-- Social Icon -->
-    <div class="social-icons">
-      <ul>
-        <a href="https://www.linkedin.com/in/pisckipratama" target="_blank">
-          <li>
-            <i class="fa fa-linkedin"></i>
-          </li>
-        </a>
-        <a href="https://www.instagram.com/pisckiprtm" target="_blank">
-          <li>
-            <i class="fa fa-instagram"></i>
-          </li>
-        </a>
-        <a href="https://medium.com/@pisckipratama" target="_blank">
-          <li>
-            <i class="fa fa-medium"></i>
-          </li>
-        </a>
-        <a href="https://www.twitter.com/pisckipratama" target="_blank">
-          <li>
-            <i class="fa fa-twitter"></i>
-          </li>
-        </a>
-        <a href="https://www.github.com/pisckipratama" target="_blank">
-          <li>
-            <i class="fa fa-github"></i>
-          </li>
-        </a>
-      </ul>
-    </div>
-
-    <!-- Resume -->
-    <div class="resume" id="resume">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-6">
-            <h3 class="text-center">My Experience</h3>
-            <ul class="timeline">
-              <li>
-                <h4><span>2018 - </span> Technical Support</h4>
-                <p>Handling complain't client, monitoring server/systems, shortfix server/systems problem, report server
-                  activity, crawling data for analyst team, create automation crawler script using bash.
-                  <br>
-                  <b>Company</b> - <a href="https://www.nolimit.id" target="_blank" style="color: #002f00;">NoLimit
-                    Indonesia</a>
-                  <br>
-                  <b>Duration</b> - 1 year 4 months [Aug 2018 - Dec 2019] <br>
-                  <b>Location</b> - Bandung <br>
-                </p>
-              </li>
-              <li>
-                <h4><span>2018 - </span> IT Technician</h4>
-                <p>Meet admin team, built LAN in a room, setting devices (printer, PC, and fotocopy machine),
-                  maintenance and troubleshoot problematic device.
-                  <br>
-                  <b>Company</b> - INASGOC <br>
-                  <b>Duration</b> - 1 month [Aug 2018] <br>
-                  <b>Location</b> - Bandung <br>
-                </p>
-              </li>
-              <li>
-                <h4><span>2016 - </span> Internship</h4>
-                <p>Maintenance devices, reinstall OS, install software, setting wireless connection to device, built
-                  small LAN.
-                  <br>
-                  <b>Company</b> - <a href="https://www.telkom.co.id" target="_blank" style="color: #002f00;">Telkom
-                    Indonesia</a>
-                  <br>
-                  <b>Duration</b> - 4 months [Jun - Sept 2016] <br>
-                  <b>Location</b> - Bandung
-                </p>
-              </li>
-            </ul>
-          </div>
-
-          <div class="col-md-6">
-            <h3 class="text-center">My Education</h3>
-            <ul class="timeline">
-              <li>
-                <h4><span>2017 - </span>Vocational High School</h4>
-                <p>Formal education. learn computer hardware, learn about Operation System, learn IT Networking material
-                  with Cisco and Mikrotik, also learn about System Administrator and Security using Linux Debian. Get
-                  MTCNA certificate.
-                  <br>
-                  <b>Institution</b> - SMK Angkasa 1 Margahayu</a>
-                  <br>
-                  <b>Session</b> - 2014 - 2017 <br>
-                  <b>Aggregat</b> - 72.00%
-                </p>
-              </li>
-              <li>
-                <h4><span>2020 - </span>Bootcamp - FullStack JavaScript</h4>
-                <p>Informal education. Learn Javascript ecosystem like NodeJS, ExpressJS jQuery, ReactJS, React-Native and VueJS.
-                  Learn HTML/CSS and Bootstrap. Learn database SQL using SQLite3 and PostgreSQL. Learn NoSQL using
-                  MongoDB. Learn ORM using Sequelize. Learn ODM using mongoose.
-                  <br>
-                  <b>Institution</b> - SMK Angkasa 1 Margahayu</a>
-                  <br>
-                  <b>Session</b> - Jan 6, 2020 -  March 28, 2020<br>
-                  <b>Project</b> - <a href="https://piscki-pms.herokuapp.com" target="_blank" style="color: #002f00;">Project Management System App</a>
-                </p>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Service -->
-    <!-- <div class="services" id="services">
-            <div class="container">
-                <h1 class="text-center">My Offered Services</h1>
-                <p class="text-center">I can create some website.</p>
-                <div class="row">
-                    <div class="col-md-4">
-                        <div class="services-box">
-                            <i class="fa fa-rocket"></i><span>Graphics</span>
-                            <p>Create website layout using according to UI/UX.</p>
-                        </div>
-                    </div>
-                    <div class="col-md-4">
-                        <div class="services-box">
-                            <i class="fa fa-laptop"></i><span>Development</span>
-                            <p>Create and development website.</p>
-                        </div>
-                    </div>
-                    <div class="col-md-4">
-                        <div class="services-box">
-                            <i class="fa fa-wifi"></i><span>Networking</span>
-                            <p>Build local area network.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div> -->
-
-    <!-- Contact -->
-    <div class="contact" id="contact">
-      <div class="container text-center">
-        <h1>Contact Me</h1>
-        <p class="text-center">If you interested about me, you can contact to my account.</p>
-        <div class="row">
-          <div class="col-md-4">
-            <i class="fa fa-phone"></i>
-            <p>+62 81394595415</p>
-          </div>
-          <div class="col-md-4">
-            <i class="fa fa-envelope"></i>
-            <p>pisckipratama@gmail.com</p>
-          </div>
-          <div class="col-md-4">
-            <i class="fa fa-firefox"></i>
-            <p><a href="https://pisckipratama.github.io/" target="_blank">pisckipratama.github.io</a></p>
-          </div>
-        </div>
-        <a href="http://bit.ly/piscki-cv" class="btn btn-primary" target="_blank">
-          <i class="fa fa-download"></i>My CV
-        </a>
-        <a type="button" href="mailto:pisckipratama@gmail.com?Subject=I%20Wanna%20Hire%20You!" class="btn btn-primary"
-          target="_top">
-          <i class="fa fa-rocket"></i>Hire Me
-        </a>
-      </div>
-      <div class="footer text-center">
-        <p>Made With <i class="fa fa-heart-o"></i> By Piscki Pratama</p>
-      </div>
-    </div>
-
-    <!-- Smooth Scroll -->
-    <script src="smooth-scroll.js"></script>
-    <script>
-      var school = new SmoothScroll('a[href*="#"]');
-    </script>
   </section>
-</body>
 
+  <section class="toolkit" id="toolkit">
+    <div class="wrap">
+      <h2>Toolkit, in the order a release travels</h2>
+      <p class="intro">From commit to production and back again, these are the tools I use at each stage.</p>
+      <ol class="pipeline">
+        <li><h3>Build</h3><p>GitLab CI, GitHub Actions, Jenkins, Docker, Git</p></li>
+        <li><h3>Secure</h3><p>SonarQube (SAST), Trivy, HashiCorp Vault, Kubernetes RBAC</p></li>
+        <li><h3>Provision</h3><p>Terraform, Ansible, Bash, Python, YAML</p></li>
+        <li><h3>Deliver</h3><p>Argo CD, Harbor, Rancher, Kong API Gateway</p></li>
+        <li><h3>Run</h3><p>Kubernetes: Vanilla, GKE, TKGI, OKD, RKE/RKE2, VKE</p></li>
+        <li><h3>Observe</h3><p>Prometheus, Grafana, Loki, ELK Stack, VictoriaLogs, Datadog</p></li>
+      </ol>
+      <dl class="base">
+        <div><dt>Cloud</dt><dd>Google Cloud, AWS, DigitalOcean, Vultr, Biznet Gio</dd></div>
+        <div><dt>Platform and data</dt><dd>Linux (Ubuntu, RHEL, CentOS), Nginx, Redis, RabbitMQ, PostgreSQL, Node.js, TCP/IP, DNS</dd></div>
+        <div><dt>Languages</dt><dd>Indonesian (native), English (intermediate)</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="credentials" id="credentials">
+    <div class="wrap">
+      <h2>Credentials</h2>
+      <ul class="certs">
+        <li><span class="yr">2026</span><h3>Google Cloud Associate Cloud Engineer</h3><p>Google Cloud</p><a href="https://www.credly.com/badges/4a61db45-4c3e-44d1-a553-c3f9764eda67/public_url" target="_blank" rel="noopener" aria-label="Verify Google Cloud Associate Cloud Engineer">Verify credential</a></li>
+        <li><span class="yr">2025</span><h3>AWS Certified Cloud Practitioner</h3><p>Amazon Web Services</p><a href="https://www.credly.com/badges/86b48345-f3cb-4dd7-9e03-8b42f9266543/public_url" target="_blank" rel="noopener" aria-label="Verify AWS Certified Cloud Practitioner">Verify credential</a></li>
+        <li><span class="yr">2023</span><h3>Certified Kubernetes Administrator (CKA)</h3><p>The Linux Foundation</p><a href="https://drive.google.com/file/d/1evTyo4NvNKXzv0t_yxLpj1J5PPRjVgJb/view?usp=sharing" target="_blank" rel="noopener" aria-label="View CKA certificate">View certificate</a></li>
+        <li><span class="yr">2023</span><h3>Certified Kubernetes Application Developer (CKAD)</h3><p>The Linux Foundation</p><a href="https://www.credly.com/badges/90633f3a-6ca3-44c2-895d-350dcde60447/public_url" target="_blank" rel="noopener" aria-label="Verify CKAD">Verify credential</a></li>
+      </ul>
+
+      <div class="cols">
+        <section>
+          <h3 class="sub">Education</h3>
+          <div class="edu">
+            <div class="logo"><img src="assets/img/logos/sttnf.png" width="270" height="270" alt="STT Nurul Fikri logo"></div>
+            <div>
+              <h4>Bachelor of Information Technology</h4>
+              <p>STT Nurul Fikri, Jakarta</p>
+              <p>Sep 2021 – Jul 2025, GPA 3.90 / 4.00</p>
+            </div>
+          </div>
+          <h3 class="sub">Recognition</h3>
+          <ul class="rows">
+            <li><span class="yr">2023</span><span>Best Employee, Nashta Group</span></li>
+            <li><span class="yr">2022</span><span>Speaker, Indonesia Linux Conference: Kubernetes for beginners using K3s</span></li>
+            <li><span class="yr">2017</span><span>Runner-up, West Java vocational skills competition (LKS), IT Network Support</span></li>
+          </ul>
+        </section>
+        <section>
+          <h3 class="sub">Training</h3>
+          <ul class="rows">
+            <li><span class="yr">2025</span><span>AWS re/Start Cloud Computing, Orbit Future Academy</span></li>
+            <li><span class="yr">2024</span><span>AWS Solutions Architect Associate training, ICS Compute</span></li>
+            <li><span class="yr">2024</span><span>AWS Cloud Developing, Digital Talent Kominfo</span></li>
+            <li><span class="yr">2024</span><span>Kong Gateway Foundations, Kong Academy</span></li>
+            <li><span class="yr">2023</span><span>Kubernetes Security Essentials, The Linux Foundation</span></li>
+            <li><span class="yr">2020</span><span>Full-stack JavaScript Bootcamp, Rubicamp</span></li>
+          </ul>
+          <h3 class="sub">Community, 2022 – 2023</h3>
+          <ul class="rows plain">
+            <li><span><strong>Google Developer Student Club NF</strong>, Developer and Speaker. Delivered technical talks and built hands-on labs on cloud, APIs and web development.</span></li>
+            <li><span><strong>Linux NF</strong>, Vice Chairman. Co-led a student organization running Linux workshops and open-source events.</span></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <h2>Hiring for a platform or DevOps team?</h2>
+        <p>I would be glad to talk about your infrastructure and how I can help.</p>
+        <div class="actions">
+          <a class="btn btn-main" href="mailto:pisckipratama@gmail.com?subject=DevOps%20opportunity">Email me</a>
+          <a class="btn" href="assets/resume/Piscki-Pratama-Resume.pdf" download>Download resume (PDF)</a>
+        </div>
+      </div>
+      <dl>
+        <div><dt>Email</dt><dd><a href="mailto:pisckipratama@gmail.com">pisckipratama@gmail.com</a></dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+6285117137705">+62 851-1713-7705</a></dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/pisckipratama" target="_blank" rel="noopener">in/pisckipratama</a></dd></div>
+        <div><dt>GitHub</dt><dd><a href="https://github.com/pisckipratama" target="_blank" rel="noopener">pisckipratama</a></dd></div>
+        <div><dt>Credly</dt><dd><a href="https://www.credly.com/users/piscki-pratama" target="_blank" rel="noopener">piscki-pratama</a></dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><p>© 2026 Piscki Febiryansyah Pratama. Company names and logos belong to their respective owners.</p></div></footer>
+</body>
 </html>
