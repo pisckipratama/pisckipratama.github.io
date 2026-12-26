@@ -4,5 +4,5 @@ fileignoreconfig:
 - filename: assets/img/piscki-pratama.jpg
   checksum: 3667aef858b7442e6629ec220b26a3688e8b23fb31b37b3529a991cea56f6cca
 - filename: index.html
-  checksum: 960a7ef510dca21706455b77cd4a1e2b6930f746d28021acac867ed4d80be9af
+  checksum: b1ad1d36056543b008ec99f801db43cee6a704a5e263bcd665b7ba17085ad10e
 version: ""
